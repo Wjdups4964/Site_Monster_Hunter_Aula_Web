@@ -1,0 +1,104 @@
+body {
+    font-family: 'Arial', Times, serif; 
+    margin: 0;
+    padding: 0;
+    background-color: #1b1b1b;
+    background-size: cover;
+}
+
+header {
+    background-color: #1b1b1b; 
+    color: white; 
+    text-align: center;
+    padding: 15px 0;
+    margin: 0;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+.corpo {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: rgb(80, 77, 77);
+    padding: 20px;
+    min-height: 100vh;
+}
+
+
+.jogos-fotos {
+    padding: 20px;
+}
+
+.tabela-jogos {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 20px; 
+}
+
+.tabela-jogos td {
+    width: 50%; 
+    padding: 0;
+    vertical-align: top;
+}
+
+.tabela-jogos a {
+    display: block;
+}
+
+.tabela-jogos img {
+    width: 100%;
+    height: auto;
+    border: 2px solid black;
+    transition: transform 0.3s; 
+    aspect-ratio: 5/4;
+    display: block; 
+}
+
+.tabela-jogos img:hover {
+    transform: scale(1.02); 
+}
+
+.jogo-imagens {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 20px;
+    aspect-ratio: 5/4;
+}
+
+.jogo-imagens img {
+    width: 100%;
+    height: auto;
+    border: 1px solid #000;
+    aspect-ratio: 5/4;
+}
+
+.descricao-jogo {
+    text-align: justify;
+    line-height: 1.5;
+    font-family: Arial, sans-serif; 
+    color: white;
+}
+
+.descricao-jogo h2 {
+    text-align: center;
+    font-family: 'Arial', Times, serif;
+}
+
+.btn-voltar {
+    display: inline-block;
+    margin: auto;
+    padding: 10px 15px;
+    background-color: #00008b;
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+}
+
+.btn-voltar:hover {
+    background-color: #000000;
+}
